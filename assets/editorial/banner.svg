@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="252" viewBox="0 0 1000 252" role="img" aria-labelledby="title description">
+<title id="title">Dennis Emadi</title><desc id="description">Software, systems and product design.</desc><style>
+.bg{fill:#F7F7F4}.card{fill:#FFFFFF}.ink{fill:#172131}.muted{fill:#526071}.accent{fill:#254CC7}.accent-line{stroke:#254CC7}.rule{stroke:#DBE1E9}.soft{fill:#E5EAF9}.soft-line{stroke:#D4DDF6}
+@media (prefers-color-scheme: dark){.bg{fill:#161C26}.card{fill:#1D2530}.ink{fill:#F4F6F9}.muted{fill:#B4BFCE}.accent{fill:#9EB4FF}.accent-line{stroke:#9EB4FF}.rule{stroke:#354253}.soft{fill:#263555}.soft-line{stroke:#394C75}}
+</style>
+<rect class="bg rule" x="1" y="1" width="998" height="250" rx="8" stroke-width="1.5"/>
+<g transform="translate(40 26)">
+  <rect x="0" y="2" width="10" height="10" class="accent" rx="2"/>
+  <text x="21" y="12" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" letter-spacing="2.5" class="muted">SOFTWARE &amp; PRODUCT DESIGN</text>
+  <text x="0" y="91" font-family="Georgia,'Times New Roman',serif" font-size="67" font-weight="400" letter-spacing="-2.5" class="ink">Dennis Emadi</text>
+  <text x="2" y="126" font-family="Arial,Helvetica,sans-serif" font-size="21" class="muted">Design-minded. Systems-driven.</text>
+  <path class="rule" d="M0 152H632" stroke-width="1.5"/>
+  <text x="2" y="179" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="1.35" font-weight="700" class="accent">PYTHON</text>
+  <circle cx="87" cy="174" r="2" class="muted"/>
+  <text x="99" y="179" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="1.35" font-weight="700" class="accent">DJANGO</text>
+  <circle cx="182" cy="174" r="2" class="muted"/>
+  <text x="194" y="179" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="1.35" font-weight="700" class="accent">TYPESCRIPT</text>
+  <text x="2" y="202" font-family="Arial,Helvetica,sans-serif" font-size="11.5" class="muted" letter-spacing=".7">BACKEND SYSTEMS · DESIGN · AI-ASSISTED DEVELOPMENT</text>
+</g>
+<g transform="translate(726 29)">
+ <rect x="0" y="0" width="234" height="194" rx="3" class="soft"/>
+ <path d="M16 16H218M16 178H218M16 16V178M218 16V178" fill="none" stroke-width="1" class="soft-line"/>
+ <circle cx="117" cy="97" r="70" class="soft-line" fill="none" stroke-width="1"/>
+ <circle cx="117" cy="97" r="50" class="soft-line" fill="none" stroke-width="1"/>
+ <path d="M42 97H192M117 22V172" class="soft-line" stroke-dasharray="3 5" fill="none"/>
+ <path d="M69 51H104A46 46 0 0 1 104 143H69V51Z" fill="none" class="accent-line" stroke-width="9"/>
+ <path d="M151 51H177M151 97H170M151 143H177" fill="none" class="accent-line" stroke-width="9" stroke-linecap="square"/>
+ <rect x="14" y="14" width="5" height="5" class="accent"/>
+ <rect x="215" y="175" width="5" height="5" class="accent"/>
+</g></svg>

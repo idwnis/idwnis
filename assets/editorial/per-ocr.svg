@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="108" viewBox="0 0 1000 108" role="img" aria-labelledby="title description"><title id="title">Persian OCR</title><desc id="description">Searchable Persian PDFs with layout preservation.</desc><style>
+.bg{fill:#F7F7F4}.card{fill:#FFFFFF}.ink{fill:#172131}.muted{fill:#526071}.accent{fill:#254CC7}.accent-line{stroke:#254CC7}.rule{stroke:#DBE1E9}.soft{fill:#E5EAF9}.soft-line{stroke:#D4DDF6}
+@media (prefers-color-scheme: dark){.bg{fill:#161C26}.card{fill:#1D2530}.ink{fill:#F4F6F9}.muted{fill:#B4BFCE}.accent{fill:#9EB4FF}.accent-line{stroke:#9EB4FF}.rule{stroke:#354253}.soft{fill:#263555}.soft-line{stroke:#394C75}}
+</style><rect x="1" y="1" width="998" height="106" rx="6" class="card rule" stroke-width="1.5"/>
+<text x="24" y="25" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" letter-spacing="1.3" class="accent">01</text>
+<rect x="24" y="39" width="54" height="54" rx="5" class="soft"/><g transform="translate(32 47) scale(.74)" fill="none" class="accent-line" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"><path d="M4 16V5H16 M35 5H46V16 M46 35V46H35 M16 46H4V35 M14 19H37 M14 26H32 M14 33H35"/></g>
+<line x1="98" y1="19" x2="98" y2="89" class="rule" stroke-width="1.5"/>
+<text x="120" y="26" font-family="Arial,Helvetica,sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.5" class="accent">PYTHON / DOCUMENT AI</text>
+<text x="120" y="55" font-family="Georgia,'Times New Roman',serif" font-size="26" class="ink">Persian OCR</text>
+<text x="121" y="80" font-family="Arial,Helvetica,sans-serif" font-size="17" class="muted">Searchable Persian PDFs with layout preservation.</text>
+<path d="M930 66L947 49H933M947 49V63" class="accent-line" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,14 +1,14 @@
-![Dennis Emadi — Systems, product design and AI-assisted development](assets/banner.svg)
+![Dennis Emadi — Systems, product design and AI-assisted development](assets/editorial/banner.svg)
 
 I build practical software at the intersection of **engineering, product design and AI-assisted development**. I’m deepening my understanding of backend architecture, debugging and system design, with a focus on reliable, maintainable software.
 
 ## Selected projects
 
-[![Persian OCR — Searchable Persian PDFs with layout preservation](assets/per-ocr.svg)](https://github.com/idwnis/per-ocr)
+[![Persian OCR — Searchable Persian PDFs with layout preservation](assets/editorial/per-ocr.svg)](https://github.com/idwnis/per-ocr)
 
-[![MADM Stepwise — Bilingual multi-criteria decision analysis](assets/madm.svg)](https://github.com/idwnis/madm-stepwise)
+[![MADM Stepwise — Bilingual multi-criteria decision analysis](assets/editorial/madm.svg)](https://github.com/idwnis/madm-stepwise)
 
-[![Academic Presentation — RTL-aware documents and slides](assets/academic.svg)](https://github.com/idwnis/academic-presentation)
+[![Academic Presentation — RTL-aware documents and slides](assets/editorial/academic.svg)](https://github.com/idwnis/academic-presentation)
 
 ## E-commerce & localization
 
