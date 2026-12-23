@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-labelledby="title desc">
+<title id="title">Dennis Emadi</title><desc id="desc">Software builder. Systems, design and AI-assisted development.</desc>
+<defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#29323B" stroke-width="1"/></pattern><linearGradient id="wash" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#161C24"/><stop offset="1" stop-color="#101318"/></linearGradient><clipPath id="frame"><rect x="1" y="1" width="998" height="268" rx="16"/></clipPath></defs>
+<rect x="1" y="1" width="998" height="268" rx="16" fill="url(#wash)" stroke="#38434D" stroke-width="1.5"/>
+<g clip-path="url(#frame)"><rect x="680" y="0" width="320" height="270" fill="url(#grid)" opacity=".55"/>
+<path d="M756 22H976V243H902 M725 243H692V109" stroke="#59685D" stroke-width="1.5" fill="none" stroke-dasharray="4 7"/>
+<g transform="translate(740 53)" fill="none" stroke="#B7F36B" stroke-width="2.5"><rect x="0" y="0" width="155" height="155" rx="18" opacity=".22"/><rect x="22" y="22" width="111" height="111" rx="13" opacity=".4"/><path d="M52 56H74L101 80L74 104H52 M102 104H116" stroke-linecap="round" stroke-linejoin="round"/><circle cx="133" cy="22" r="4" fill="#B7F36B"/><circle cx="22" cy="133" r="4" fill="#B7F36B"/></g>
+<rect x="0" y="0" width="6" height="270" fill="#B7F36B"/></g>
+<g font-family="ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace">
+<text x="44" y="47" fill="#B7F36B" font-size="15" font-weight="700" letter-spacing="3">IDWNIS / SOFTWARE &amp; DESIGN</text>
+<text x="44" y="94" fill="#A7B2B4" font-size="15" letter-spacing="1.8">BUILDING PRACTICAL SOFTWARE</text>
+</g>
+<text x="41" y="157" fill="#F1F4F1" font-family="Arial,Helvetica,sans-serif" font-size="61" font-weight="700" letter-spacing="-2">Dennis Emadi</text>
+<text x="44" y="196" fill="#A7B2B4" font-family="Arial,Helvetica,sans-serif" font-size="20">Systems · Product design · AI-assisted development</text>
+<path d="M44 219H655" stroke="#38434D"/>
+<text x="44" y="245" fill="#B7F36B" font-size="13" font-family="ui-monospace,Consolas,monospace">PYTHON / DJANGO / TYPESCRIPT</text>
+<text x="953" y="245" fill="#A7B2B4" font-size="12" font-family="ui-monospace,Consolas,monospace" text-anchor="end">@idwnis</text></svg>
